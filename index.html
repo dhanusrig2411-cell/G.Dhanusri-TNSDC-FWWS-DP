@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Myportfolio</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Portfolio — Dhanusri.G</title>
+  <meta name="description" content="Student digital portfolio showcasing projects, skills, and contact." />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Dhanusri. G</a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi — I'm <span class="accent">Dhanusri. G</span></h1>
+          <p class="lead">A student passionate about web development, design, and solving real problems using code.</p>
+          <p class="cta-row">
+            <a class="btn" href="#projects">See my work</a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <!-- decorative card, can replace with photo -->
+          <img src="<a href="https://ibb.co/yBNBcJKp"><img src="https://i.ibb.co/4gFgnxC2/IMG-20250829-WA0001.jpg" alt="IMG-20250829-WA0001" border="0"></a>" alt="Portrait placeholder">
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>I'm a student learning web development. I enjoy building projects that blend clean UI, accessibility, and performance. I study/major in <strong>[Your Major]</strong> and I work on personal projects and open-source.</p>
+
+        <div class="about-grid">
+          <div>
+            <h3>Education</h3>
+            <p>[Your School], [Degree], Expected graduation: YYYY</p>
+          </div>
+          <div>
+            <h3>Interests</h3>
+            <p>Web dev, UI/UX, JavaScript, Python, data visualisation, team projects.</p>
+          </div>
+          <div>
+            <h3>Availability</h3>
+            <p>Open to internships, collaborations, and freelance projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="muted">A selection of class projects and personal builds. Click a card to see details.</p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project card 1 -->
+          <article class="project-card" data-title="Portfolio Site" data-desc="A responsive portfolio built with HTML, CSS and JS." data-links='{"code":"https://github.com/yourname/portfolio","live":"#"}'>
+            <img src="https://via.placeholder.com/600x360?text=Project+1" alt="Project 1 screenshot">
+            <div class="project-body">
+              <h3>Portfolio Site</h3>
+              <p class="small">Personal website with projects, blog, and contact.</p>
+            </div>
+          </article>
+
+          <!-- Project card 2 -->
+          <article class="project-card" data-title="ToDo App" data-desc="A small JS To-Do with local storage and filters." data-links='{"code":"https://github.com/yourname/todo","live":"#"}'>
+            <img src="https://via.placeholder.com/600x360?text=Project+2" alt="Project 2 screenshot">
+            <div class="project-body">
+              <h3>ToDo App</h3>
+              <p class="small">Task manager with persistence.</p>
+            </div>
+          </article>
+
+          <!-- Project card 3 -->
+          <article class="project-card" data-title="Data Viz" data-desc="Charting dataset using D3.js and responsive SVGs." data-links='{"code":"https://github.com/yourname/dataviz","live":"#"}'>
+            <img src="https://via.placeholder.com/600x360?text=Project+3" alt="Project 3 screenshot">
+            <div class="project-body">
+              <h3>Data Viz</h3>
+              <p class="small">Interactive charts for a class assignment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>HTML & CSS</h4>
+            <progress value="85" max="100">85%</progress>
+          </div>
+          <div class="skill">
+            <h4>JavaScript</h4>
+            <progress value="75" max="100">75%</progress>
+          </div>
+          <div class="skill">
+            <h4>React & Tools</h4>
+            <progress value="60" max="100">60%</progress>
+          </div>
+          <div class="skill">
+            <h4>Python</h4>
+            <progress value="55" max="100">55%</progress>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>Want to work together? Fill the form or email me at <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your full name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project or opportunity"></textarea>
+
+          <div class="form-row">
+            <button type="submit" class="btn">Send message</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Dhanusri. G— Student Portfolio</small>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal (hidden by default) -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <p id="modalLinks"></p>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
